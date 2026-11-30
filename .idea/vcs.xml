@@ -2,5 +2,18 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/AI 网关/ai-mip-chat/ai-core" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/AI 网关/ai-mip-chat/aigc-multimedia" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/AI 网关/ai-mip-chat/mip-chat" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/nginx管控平台/nginx平台代码/lb-gnc-k8s-dashboard" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/nginx管控平台/nginx平台代码/lb-sphere" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/nginx管控平台/nginx平台代码/nginx-agent" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/nginx管控平台/nginx平台代码/nginx-config-parser" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/nginx管控平台/nginx平台代码/nginxserverless" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/分布式任务调度平台/djs/djs-core" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/分布式任务调度平台/djs/djs-dispatch-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/分布式任务调度平台/djs/djs-dispatch-center" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/分布式任务调度平台/djs/djs-dispatch-executor" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/项目分析-20261019/分布式任务调度平台/djs/gnc-midea-scheduler-job" vcs="Git" />
   </component>
 </project>
